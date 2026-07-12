@@ -1,0 +1,117 @@
+/* Custom CSS for PDF Export */
+
+/* Page settings */
+@page {
+    margin: 2.5cm;
+    size: A4;
+}
+
+/* Body */
+body {
+    font-family: "Arial", sans-serif;
+    line-height: 1.6;
+    font-size: 11pt;
+}
+
+/* Headings */
+h1 {
+    color: #2c3e50;
+    font-size: 24pt;
+    page-break-before: always;
+    padding-top: 20px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #34495e;
+    font-size: 18pt;
+    margin-top: 30px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #555;
+    font-size: 14pt;
+    margin-top: 20px;
+}
+
+/* Code blocks */
+pre {
+    background-color: #f4f4f4;
+    border-left: 4px solid #3498db;
+    padding: 15px;
+    overflow-x: auto;
+    font-size: 9pt;
+    page-break-inside: avoid;
+}
+
+code {
+    background-color: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: "Courier New", monospace;
+    font-size: 9pt;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px 0;
+    page-break-inside: avoid;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+/* Blockquotes */
+blockquote {
+    border-left: 4px solid #3498db;
+    padding-left: 15px;
+    color: #555;
+    font-style: italic;
+    background-color: #f9f9f9;
+    padding: 10px 15px;
+    margin: 20px 0;
+}
+
+/* Avoid page breaks inside these elements */
+h1, h2, h3, h4, h5, h6, pre, table, figure {
+    page-break-inside: avoid;
+}
+
+/* Page numbers */
+@page {
+    @bottom-right {
+        content: counter(page);
+        font-size: 9pt;
+        color: #666;
+    }
+}
