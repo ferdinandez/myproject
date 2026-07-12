@@ -1,0 +1,12 @@
+# Java
+*.java linguist-language=Java
+
+# Markdown
+*.md linguist-documentation
+
+# Batch files
+*.bat linguist-language=Shell
+
+# Exclude from stats
+*.md linguist-vendored=false
+docs/* linguist-documentation
